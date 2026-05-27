@@ -1,0 +1,9 @@
+identificacion,nombre,correo,telefono,tipoCliente,presupuesto,zonaInteres,tipoDeseado,finalidadDeseada,habitacionesMinimas,estadoBusqueda,favoritos,consultas,visitados,descartados,probabilidadCierre
+"C1005","Juan Sebastián Morales","juan.morales@email.com","3158881122",VIP,7.0E8,"Oeste",CASA,VENTA,4,NEGOCIANDO,"I1007","I1007|I1007|I1007","","",40
+"C1004","Constructora Horizonte S.A.S.","compras@horizonte.com","6025551010",EMPRESA,1.0E7,"Industrial",BODEGA,ARRIENDO,0,ACTIVA,"","I1009|I1009","","",25
+"C1003","Andrés Felipe López","andres.lopez@email.com","3225556677",NORMAL,3000000.0,"Centro",OFICINA,ARRIENDO,0,EXPLORANDO,"","I1004|I1004","","",0
+"C1002","María Fernanda Pérez","maria.perez@email.com","3112223344",NORMAL,3500000.0,"Norte",CASA,ARRIENDO,3,ACTIVA,"","I1003|I1003","","",25
+"C1001","Daniel Andrés Garzón Medina","daniel.garzon@email.com","3004567890",VIP,2.2E8,"Sur",APARTAMENTO,VENTA,2,ACTIVA,"I1001|I1002","I1001|I1002|I1001|I1002|I1001|I1002","","",80
+"C1008","Sofía Martínez","sofia.martinez@email.com","3109998877",NORMAL,3.3E8,"Jamundí",CASA,VENTA,3,ACTIVA,"I1010","I1010|I1010|I1010","","",35
+"C1007","Inversiones Pacífico Ltda.","gerencia@pacifico.com","6024445566",EMPRESA,5.0E8,"Norte",OFICINA,VENTA,0,ACTIVA,"I1011","I1011|I1011|I1011","","",35
+"C1006","Camila Rodríguez","camila.rodriguez@email.com","3017778899",NORMAL,1800000.0,"Sur",APARTAMENTO,ARRIENDO,2,ACTIVA,"","I1002|I1002","","",25

@@ -1,0 +1,12 @@
+codigo,direccion,ciudad,zona,tipo,finalidad,precio,area,habitaciones,banios,estado,disponible,asesor,visitas,cambiosPrecio
+"I1003","Av. 6N # 15-40","Cali","Norte",CASA,ARRIENDO,3200000.0,145.0,4,3,ARRENDADO,false,"A2",1,0
+"I1002","Carrera 85 # 14-22","Cali","Sur",APARTAMENTO,ARRIENDO,1650000.0,58.0,2,2,PUBLICADO,true,"A1",2,0
+"I1001","Calle 10 # 20-30","Cali","Sur",APARTAMENTO,VENTA,1.85E8,72.0,3,2,PUBLICADO,true,"A1",1,0
+"I1012","Ciudad Jardín","Cali","Sur",CASA,VENTA,9.2E8,260.0,5,5,PUBLICADO,true,"A1",0,0
+"I1007","Carrera 2 Oeste # 7-18","Cali","Oeste",CASA,VENTA,6.8E8,210.0,4,4,PUBLICADO,true,"A4",1,0
+"I1006","Calle 44N # 3N-65","Cali","Norte",APARTAMENTO,VENTA,4.2E8,96.0,3,3,PUBLICADO,true,"A2",0,0
+"I1005","Km 4 vía Jamundí","Jamundí","Jamundí",LOTE,VENTA,1.35E8,320.0,0,0,PUBLICADO,true,"A5",0,0
+"I1004","Calle 5 # 12-01","Cali","Centro",OFICINA,ARRIENDO,2800000.0,82.0,0,1,PUBLICADO,true,"A3",1,0
+"I1009","Zona Industrial Acopi","Yumbo","Industrial",BODEGA,ARRIENDO,9500000.0,620.0,0,3,PUBLICADO,true,"A3",1,0
+"I1008","Av. Roosevelt # 39-20","Cali","Sur",LOCAL_COMERCIAL,ARRIENDO,4500000.0,120.0,0,2,PUBLICADO,true,"A1",0,0
+"I1010","Conjunto Reserva del Río","Jamundí","Jamundí",CASA,VENTA,3.1E8,118.0,3,3,PUBLICADO,true,"A5",1,0

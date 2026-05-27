@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Ejecutar PropTech" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.proptech.app.Main" />
+    <module name="PropTechEnterprise_CodigoLimpio_Daniel" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,6 @@
+identificacion,nombre,contacto,zonaAsignada,cargaVisitas,cierres,efectividad,inmueblesAsignados
+"A1","Laura Gómez","laura.gomez@proptech.com","Sur",3,0,0.00,"[I1002, I1001, I1012, I1008]"
+"A2","Carlos Ruiz","carlos.ruiz@proptech.com","Norte",2,1,50.00,"[I1003, I1011, I1006]"
+"A3","Paula Torres","paula.torres@proptech.com","Centro",2,0,0.00,"[I1004, I1009]"
+"A4","Miguel Herrera","miguel.herrera@proptech.com","Oeste",1,0,0.00,"[I1007]"
+"A5","Valentina Ríos","valentina.rios@proptech.com","Jamundí",1,0,0.00,"[I1005, I1010]"
